@@ -1,0 +1,20 @@
+.env
+.agents/
+.pnpm-store/
+.pytest_cache/
+backend/.env
+backend/.venv/
+backend/data/
+backend/.pytest_cache/
+backend/__pycache__/
+**/__pycache__/
+*.pyc
+app/node_modules/
+app/.next/
+app/dist/
+app/.wrangler/
+app/tsconfig.tsbuildinfo
+
+# Local reference material, not required to run the app
+AI 기반 체계적 문헌고찰 및 메타분석.pptx
+CAR_Query-Guided Confidence-Aware Reranking for RAG.pdf
